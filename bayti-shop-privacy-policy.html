@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — Bayti Shop</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #f9f9f9; color: #222; padding: 24px 16px; }
+  .container { max-width: 680px; margin: 0 auto; background: #fff; border-radius: 10px; padding: 32px 28px; }
+  h1 { font-size: 22px; margin-bottom: 6px; color: #111; }
+  .subtitle { font-size: 13px; color: #888; margin-bottom: 28px; }
+  h2 { font-size: 16px; margin: 24px 0 8px; color: #111; }
+  p, li { font-size: 14px; line-height: 1.8; color: #444; }
+  ul { padding-right: 20px; }
+  li { margin-bottom: 4px; }
+  .divider { border: none; border-top: 1px solid #eee; margin: 28px 0; }
+  .contact { background: #f5f5f5; border-radius: 8px; padding: 16px; font-size: 13px; color: #555; }
+  .lang-toggle { text-align: center; margin-bottom: 24px; }
+  .lang-toggle button { background: none; border: 1px solid #ddd; border-radius: 6px; padding: 6px 16px; font-size: 13px; cursor: pointer; margin: 0 4px; }
+  .lang-toggle button.active { background: #222; color: #fff; border-color: #222; }
+  #ar { display: block; }
+  #fr { display: none; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-toggle">
+    <button class="active" onclick="show('ar')">العربية</button>
+    <button onclick="show('fr')">Français</button>
+  </div>
+
+  <div id="ar">
+    <h1>سياسة الخصوصية</h1>
+    <p class="subtitle">Bayti Shop — آخر تحديث: 2026</p>
+
+    <h2>1. المعلومات التي نجمعها</h2>
+    <p>عند تقديم طلبك عبر إعلاناتنا على فيسبوك، نقوم بجمع المعلومات التالية:</p>
+    <ul>
+      <li>الاسم الكامل</li>
+      <li>رقم الهاتف</li>
+    </ul>
+
+    <h2>2. كيف نستخدم معلوماتك</h2>
+    <p>نستخدم معلوماتك فقط من أجل:</p>
+    <ul>
+      <li>التواصل معك لتأكيد طلبك</li>
+      <li>تنسيق التوصيل إلى عنوانك</li>
+    </ul>
+
+    <h2>3. مشاركة المعلومات</h2>
+    <p>لا نشارك معلوماتك الشخصية مع أي طرف ثالث، باستثناء شركة التوصيل المختارة وذلك فقط لإتمام عملية التسليم.</p>
+
+    <h2>4. الاحتفاظ بالبيانات</h2>
+    <p>نحتفظ بمعلوماتك فقط طالما كان ذلك ضرورياً لإتمام طلبك.</p>
+
+    <h2>5. حقوقك</h2>
+    <p>يحق لك في أي وقت طلب حذف بياناتك أو الاطلاع عليها عبر التواصل معنا مباشرة.</p>
+
+    <hr class="divider">
+
+    <div class="contact">
+      للتواصل معنا: <strong>Bayti Shop</strong> — المغرب<br>
+      واتساب: متوفر عند الطلب
+    </div>
+  </div>
+
+  <div id="fr">
+    <h1>Politique de confidentialité</h1>
+    <p class="subtitle">Bayti Shop — Dernière mise à jour : 2026</p>
+
+    <h2>1. Informations collectées</h2>
+    <p>Lorsque vous soumettez votre demande via nos publicités Facebook, nous collectons :</p>
+    <ul>
+      <li>Nom complet</li>
+      <li>Numéro de téléphone</li>
+    </ul>
+
+    <h2>2. Utilisation de vos informations</h2>
+    <p>Vos informations sont utilisées uniquement pour :</p>
+    <ul>
+      <li>Vous contacter afin de confirmer votre commande</li>
+      <li>Coordonner la livraison à votre adresse</li>
+    </ul>
+
+    <h2>3. Partage des informations</h2>
+    <p>Nous ne partageons vos données personnelles avec aucun tiers, sauf le transporteur retenu pour assurer la livraison de votre commande.</p>
+
+    <h2>4. Conservation des données</h2>
+    <p>Vos informations sont conservées uniquement le temps nécessaire à l'exécution de votre commande.</p>
+
+    <h2>5. Vos droits</h2>
+    <p>Vous pouvez à tout moment demander la suppression ou la consultation de vos données en nous contactant directement.</p>
+
+    <hr class="divider">
+
+    <div class="contact">
+      Nous contacter : <strong>Bayti Shop</strong> — Maroc<br>
+      WhatsApp : disponible sur demande
+    </div>
+  </div>
+
+</div>
+
+<script>
+function show(lang) {
+  document.getElementById('ar').style.display = lang === 'ar' ? 'block' : 'none';
+  document.getElementById('fr').style.display = lang === 'fr' ? 'block' : 'none';
+  document.querySelectorAll('.lang-toggle button').forEach((b, i) => {
+    b.classList.toggle('active', (i === 0 && lang === 'ar') || (i === 1 && lang === 'fr'));
+  });
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+}
+</script>
+</body>
+</html>
